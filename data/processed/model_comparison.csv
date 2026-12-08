@@ -1,0 +1,4 @@
+Model,CV_ROC_AUC,Test_Accuracy,Test_Precision,Test_Recall,Test_F1,Test_ROC_AUC
+Logistic Regression (Balanced),0.88,0.7754,0.5778,0.8242,0.6793,0.8717
+Random Forest (Balanced),0.8811,0.7912,0.6043,0.8012,0.689,0.8748
+Gradient Boosting,0.8838,0.8328,0.7433,0.6427,0.6893,0.8823

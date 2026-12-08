@@ -1,0 +1,412 @@
+Customer_ID,State,Age,Contract,Internet_Type,Online_Security,Premium_Support,Payment_Method,Clean_Monthly_Charge,Churn_Risk_Pct,Risk_Tier,Recommended_Action
+82118-JAM,Jammu & Kashmir,69,Month-to-Month,Cable,No,No,Mailed Check,24.2,96.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+77137-MAH,Maharashtra,52,Month-to-Month,DSL,No,No,Mailed Check,45.55,93.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+28237-JHA,Jharkhand,52,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,69.85,91.6,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+89382-ASS,Assam,56,Month-to-Month,DSL,No,Yes,Bank Withdrawal,29.75,91.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+28782-PUN,Punjab,58,Month-to-Month,DSL,No,No,Mailed Check,44.95,90.3,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+77658-AND,Andhra Pradesh,44,Month-to-Month,DSL,No,No,Bank Withdrawal,24.4,89.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+94070-JAM,Jammu & Kashmir,21,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,90.1,88.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+46190-GUJ,Gujarat,27,Month-to-Month,DSL,No,No,Mailed Check,55.55,88.3,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+46730-ASS,Assam,18,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,74.75,88.2,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+11751-TAM,Tamil Nadu,18,Month-to-Month,DSL,No,No,Mailed Check,24.3,87.9,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+42864-ODI,Odisha,29,Month-to-Month,DSL,No,No,Mailed Check,30.25,86.8,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+52279-TAM,Tamil Nadu,53,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,80.7,86.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+79777-MAH,Maharashtra,77,Month-to-Month,Fiber Optic,No,No,Mailed Check,72.6,86.0,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+28281-KAR,Karnataka,56,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,80.35,85.8,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+85031-RAJ,Rajasthan,60,Month-to-Month,DSL,No,No,Bank Withdrawal,44.0,85.3,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+33621-MAD,Madhya Pradesh,42,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.35,85.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+44700-DEL,Delhi,48,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,84.6,84.9,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+24696-BIH,Bihar,69,Month-to-Month,DSL,No,No,Bank Withdrawal,43.95,84.8,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+31129-AND,Andhra Pradesh,68,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.35,84.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+66766-UTT,Uttar Pradesh,38,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,74.95,84.2,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+39623-HAR,Haryana,85,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,74.6,84.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+97828-MAH,Maharashtra,57,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,92.0,83.2,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+61025-MAH,Maharashtra,45,Month-to-Month,DSL,No,No,Bank Withdrawal,49.85,82.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+25763-JHA,Jharkhand,47,Month-to-Month,Cable,No,No,Bank Withdrawal,44.15,82.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+98788-TAM,Tamil Nadu,58,Month-to-Month,No Internet,No,No,Mailed Check,20.05,82.0,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+55757-KAR,Karnataka,32,Month-to-Month,Cable,No,Yes,Mailed Check,55.8,81.8,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+67882-UTT,Uttar Pradesh,44,Month-to-Month,DSL,No,No,Bank Withdrawal,43.8,81.6,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+84789-PUN,Punjab,46,Month-to-Month,Fiber Optic,No,Yes,Bank Withdrawal,107.95,80.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+45561-MAH,Maharashtra,44,Month-to-Month,No Internet,No,No,Mailed Check,20.0,80.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+55831-TAM,Tamil Nadu,43,Month-to-Month,No Internet,No,No,Mailed Check,19.95,80.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+79427-KAR,Karnataka,67,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.1,80.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+16733-ODI,Odisha,76,Month-to-Month,DSL,No,No,Credit Card,45.85,80.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+82010-WES,West Bengal,46,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,79.55,79.3,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+86369-BIH,Bihar,59,Month-to-Month,DSL,No,No,Bank Withdrawal,54.3,79.2,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+52641-JHA,Jharkhand,44,Month-to-Month,Fiber Optic,No,No,Mailed Check,71.1,79.0,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+26500-GUJ,Gujarat,62,Month-to-Month,Cable,Yes,No,Mailed Check,62.15,77.8,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+13823-TEL,Telangana,31,Month-to-Month,DSL,No,No,Bank Withdrawal,24.5,77.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+15349-UTT,Uttar Pradesh,47,Month-to-Month,DSL,No,No,Bank Withdrawal,50.15,77.2,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+44709-WES,West Bengal,72,Month-to-Month,DSL,No,No,Bank Withdrawal,30.75,77.2,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+16068-BIH,Bihar,44,Month-to-Month,DSL,No,No,Bank Withdrawal,25.25,76.7,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+87024-KAR,Karnataka,58,Month-to-Month,Fiber Optic,No,No,Credit Card,71.3,76.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+39866-MAH,Maharashtra,24,Month-to-Month,DSL,No,No,Bank Withdrawal,45.55,76.0,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+17597-HAR,Haryana,33,Month-to-Month,DSL,No,No,Bank Withdrawal,29.85,75.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+79700-KER,Kerala,53,Month-to-Month,Fiber Optic,No,No,Mailed Check,107.95,75.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+12490-TEL,Telangana,52,Month-to-Month,Fiber Optic,No,No,Mailed Check,74.75,75.0,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+41235-WES,West Bengal,37,Month-to-Month,DSL,No,No,Bank Withdrawal,44.8,74.6,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+46865-PUN,Punjab,18,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,79.45,74.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+66669-HAR,Haryana,44,Month-to-Month,Cable,No,No,Bank Withdrawal,44.05,74.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+26448-BIH,Bihar,57,Month-to-Month,DSL,No,Yes,Bank Withdrawal,75.3,74.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+89303-AND,Andhra Pradesh,51,Month-to-Month,Fiber Optic,No,No,Credit Card,69.95,74.2,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+71752-TEL,Telangana,51,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.9,74.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+66712-GUJ,Gujarat,47,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,84.3,73.7,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+29371-WES,West Bengal,23,Month-to-Month,DSL,No,No,Bank Withdrawal,55.3,73.4,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+81235-JHA,Jharkhand,42,Month-to-Month,DSL,No,No,Credit Card,44.9,72.9,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+71197-PUN,Punjab,38,Month-to-Month,Cable,Yes,No,Bank Withdrawal,77.4,72.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+13744-AND,Andhra Pradesh,41,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.65,72.1,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+51751-KER,Kerala,62,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.15,71.8,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+41196-MAH,Maharashtra,29,Month-to-Month,DSL,No,No,Bank Withdrawal,45.0,71.0,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+28378-MAD,Madhya Pradesh,65,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.45,70.5,High Risk (>=70%),Priority Call: Offer 1-Year Discount + Free Security/Support Bundle
+39128-PUN,Punjab,36,Month-to-Month,DSL,No,No,Bank Withdrawal,44.75,69.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+24754-AND,Andhra Pradesh,63,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,69.55,69.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+72357-MAD,Madhya Pradesh,53,Month-to-Month,DSL,No,No,Credit Card,44.3,69.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+99862-BIH,Bihar,30,Month-to-Month,Fiber Optic,No,Yes,Bank Withdrawal,74.0,68.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+58577-ODI,Odisha,44,Month-to-Month,DSL,No,No,Credit Card,45.85,68.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+91320-PUD,Puducherry,58,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.1,68.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+96967-CHH,Chhattisgarh,33,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,89.35,67.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+83080-HAR,Haryana,54,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.15,67.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+37131-MAH,Maharashtra,52,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,89.25,67.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+39332-TEL,Telangana,44,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,80.55,67.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+86315-TAM,Tamil Nadu,54,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.95,67.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+84843-MAD,Madhya Pradesh,57,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,75.1,67.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+29626-WES,West Bengal,67,Month-to-Month,DSL,Yes,No,Bank Withdrawal,50.15,67.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+99855-MAH,Maharashtra,50,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,69.7,67.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+66413-TAM,Tamil Nadu,53,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,80.5,67.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+97497-RAJ,Rajasthan,24,Month-to-Month,DSL,No,No,Bank Withdrawal,49.9,66.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+25517-RAJ,Rajasthan,40,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,91.45,66.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+74518-ODI,Odisha,27,Month-to-Month,DSL,No,No,Bank Withdrawal,44.45,66.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+55043-UTT,Uttar Pradesh,43,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,69.9,66.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+24990-WES,West Bengal,36,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,71.65,66.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+66868-HAR,Haryana,25,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.25,65.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+97427-JAM,Jammu & Kashmir,27,Month-to-Month,No Internet,No,No,Credit Card,20.35,65.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+62535-AND,Andhra Pradesh,42,Month-to-Month,Cable,No,Yes,Credit Card,70.7,65.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+95748-UTT,Uttar Pradesh,22,Month-to-Month,No Internet,No,No,Mailed Check,25.4,65.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+94124-MAH,Maharashtra,21,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,79.95,65.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+54172-RAJ,Rajasthan,64,Month-to-Month,DSL,No,No,Credit Card,56.55,65.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+74979-MAD,Madhya Pradesh,49,Month-to-Month,Cable,No,Yes,Bank Withdrawal,29.05,65.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+73547-KAR,Karnataka,43,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,84.05,64.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+22765-MAH,Maharashtra,40,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.45,64.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+83308-TAM,Tamil Nadu,40,Month-to-Month,DSL,No,No,Mailed Check,29.65,64.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+19998-AND,Andhra Pradesh,18,Month-to-Month,Fiber Optic,No,No,Credit Card,85.7,64.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+27856-UTT,Uttar Pradesh,33,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.25,64.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+34319-UTT,Uttar Pradesh,40,Month-to-Month,DSL,No,No,Credit Card,50.15,64.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+88215-KAR,Karnataka,19,Month-to-Month,DSL,No,No,Bank Withdrawal,50.05,63.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+78253-GUJ,Gujarat,63,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,85.0,63.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+84687-PUN,Punjab,31,Month-to-Month,Cable,No,No,Credit Card,24.7,63.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+32563-KAR,Karnataka,34,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,69.8,63.0,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+84613-BIH,Bihar,30,Month-to-Month,Fiber Optic,No,No,Credit Card,79.15,62.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+23632-HAR,Haryana,37,Month-to-Month,Fiber Optic,Yes,No,Bank Withdrawal,97.1,62.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+82473-AND,Andhra Pradesh,63,Month-to-Month,DSL,No,No,Credit Card,29.8,62.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+43908-WES,West Bengal,36,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,70.35,62.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+82170-TAM,Tamil Nadu,41,Month-to-Month,DSL,No,No,Mailed Check,44.6,62.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+85917-TAM,Tamil Nadu,53,Month-to-Month,No Internet,No,No,Credit Card,19.5,62.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+46792-MAD,Madhya Pradesh,59,Month-to-Month,DSL,No,Yes,Credit Card,35.9,62.0,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+32063-UTT,Uttar Pradesh,63,Month-to-Month,No Internet,No,No,Credit Card,19.0,61.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+13058-MAD,Madhya Pradesh,58,Month-to-Month,DSL,No,No,Mailed Check,46.1,61.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+28266-JAM,Jammu & Kashmir,32,Month-to-Month,DSL,No,No,Credit Card,25.35,61.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+94305-KAR,Karnataka,49,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.75,61.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+23729-UTT,Uttar Pradesh,58,Month-to-Month,No Internet,No,No,Credit Card,19.65,60.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+76419-KAR,Karnataka,46,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,94.9,60.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+68826-MAH,Maharashtra,48,Month-to-Month,Cable,No,No,Bank Withdrawal,24.7,60.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+18027-UTT,Uttar Pradesh,58,Month-to-Month,No Internet,No,No,Credit Card,19.9,60.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+13123-BIH,Bihar,46,Month-to-Month,Fiber Optic,Yes,No,Bank Withdrawal,100.2,60.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+54564-AND,Andhra Pradesh,55,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,76.1,59.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+86362-ASS,Assam,35,Month-to-Month,Fiber Optic,No,Yes,Mailed Check,74.3,59.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+78918-BIH,Bihar,59,Month-to-Month,Fiber Optic,Yes,No,Credit Card,86.05,59.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+28681-HAR,Haryana,33,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,75.55,59.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+56460-MAH,Maharashtra,38,Month-to-Month,Fiber Optic,No,No,Credit Card,,59.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+62359-AND,Andhra Pradesh,48,Month-to-Month,Cable,No,Yes,Credit Card,33.6,59.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+83486-MAH,Maharashtra,34,Month-to-Month,Fiber Optic,No,No,Credit Card,75.35,59.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+36339-UTT,Uttar Pradesh,54,Month-to-Month,No Internet,No,No,Credit Card,19.9,58.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+34713-KER,Kerala,58,Month-to-Month,Fiber Optic,Yes,No,Credit Card,90.75,57.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+95594-TAM,Tamil Nadu,64,Month-to-Month,DSL,No,No,Bank Withdrawal,44.0,57.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+53350-TEL,Telangana,37,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,74.5,57.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+19541-ODI,Odisha,37,Month-to-Month,Cable,No,No,Credit Card,45.25,57.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+53295-WES,West Bengal,35,Month-to-Month,No Internet,No,No,Bank Withdrawal,25.7,56.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+89154-RAJ,Rajasthan,47,Month-to-Month,Cable,No,No,Credit Card,49.2,56.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+93700-MAH,Maharashtra,57,Month-to-Month,Cable,Yes,No,Credit Card,50.7,56.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+38452-MAH,Maharashtra,34,Month-to-Month,DSL,Yes,No,Bank Withdrawal,47.95,55.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+67941-PUN,Punjab,46,Month-to-Month,DSL,No,No,Credit Card,54.15,55.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+46378-MAH,Maharashtra,59,Month-to-Month,Fiber Optic,No,No,Credit Card,70.4,55.0,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+16032-AND,Andhra Pradesh,47,Month-to-Month,DSL,No,No,Bank Withdrawal,46.6,54.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+27461-MAD,Madhya Pradesh,22,Month-to-Month,Cable,No,No,Credit Card,44.55,54.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+47492-AND,Andhra Pradesh,30,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.15,54.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+86703-WES,West Bengal,54,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.65,54.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+28398-TEL,Telangana,59,Month-to-Month,No Internet,No,No,Credit Card,20.0,54.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+29525-TAM,Tamil Nadu,50,Month-to-Month,DSL,No,No,Credit Card,25.0,53.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+44202-TEL,Telangana,50,Month-to-Month,Fiber Optic,No,No,Credit Card,69.95,53.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+71509-HAR,Haryana,40,Month-to-Month,DSL,No,No,Bank Withdrawal,54.65,53.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+82129-JHA,Jharkhand,26,Month-to-Month,DSL,No,No,Credit Card,58.7,53.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+56256-UTT,Uttar Pradesh,40,Month-to-Month,Fiber Optic,No,No,Credit Card,70.3,53.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+78978-UTT,Uttar Pradesh,54,Month-to-Month,No Internet,No,No,Credit Card,19.3,53.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+75671-PUD,Puducherry,34,Month-to-Month,Cable,No,No,Bank Withdrawal,45.4,53.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+28873-TAM,Tamil Nadu,55,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,74.95,53.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+85027-KAR,Karnataka,57,Month-to-Month,No Internet,No,No,Credit Card,19.75,53.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+87077-TAM,Tamil Nadu,62,Month-to-Month,Cable,No,No,Credit Card,69.0,53.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+19539-PUN,Punjab,37,Month-to-Month,DSL,No,No,Credit Card,45.4,53.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+47624-TAM,Tamil Nadu,62,Month-to-Month,DSL,No,No,Mailed Check,,52.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+17796-BIH,Bihar,65,Month-to-Month,Cable,Yes,No,Bank Withdrawal,48.45,52.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+42358-BIH,Bihar,53,Month-to-Month,DSL,No,No,Bank Withdrawal,54.2,52.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+59750-AND,Andhra Pradesh,49,Month-to-Month,Fiber Optic,No,No,Credit Card,74.9,52.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+13666-UTT,Uttarakhand,57,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,95.4,52.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+36628-GUJ,Gujarat,44,Month-to-Month,Fiber Optic,Yes,Yes,Bank Withdrawal,80.15,52.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+27465-JAM,Jammu & Kashmir,50,Month-to-Month,No Internet,No,No,Credit Card,19.85,52.0,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+21288-MAH,Maharashtra,63,Month-to-Month,DSL,No,No,Bank Withdrawal,60.25,51.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+68556-MAH,Maharashtra,68,Month-to-Month,No Internet,No,No,Credit Card,20.2,51.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+38920-PUN,Punjab,50,Month-to-Month,Cable,No,No,Bank Withdrawal,43.85,51.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+88107-JAM,Jammu & Kashmir,58,Month-to-Month,DSL,No,Yes,Credit Card,30.55,50.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+33773-UTT,Uttar Pradesh,58,Month-to-Month,No Internet,No,No,Credit Card,20.6,50.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+44655-TEL,Telangana,41,Month-to-Month,DSL,No,Yes,Mailed Check,50.5,50.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+35658-JHA,Jharkhand,35,Month-to-Month,No Internet,No,No,Mailed Check,20.45,50.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+29093-ASS,Assam,57,Month-to-Month,No Internet,No,No,Mailed Check,20.45,50.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+12056-WES,West Bengal,27,Month-to-Month,Fiber Optic,No,No,Bank Withdrawal,90.4,50.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+26902-TEL,Telangana,52,Month-to-Month,Fiber Optic,No,Yes,Bank Withdrawal,95.85,50.0,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+47611-WES,West Bengal,25,Month-to-Month,DSL,No,No,Bank Withdrawal,55.25,49.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+38577-BIH,Bihar,30,Month-to-Month,DSL,No,No,Bank Withdrawal,44.5,49.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+77678-JHA,Jharkhand,41,Month-to-Month,DSL,Yes,No,Bank Withdrawal,49.55,49.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+34110-MAH,Maharashtra,20,Month-to-Month,Cable,No,No,Bank Withdrawal,50.1,48.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+16931-BIH,Bihar,39,Month-to-Month,No Internet,No,No,Credit Card,19.3,48.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+41427-HAR,Haryana,37,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.2,48.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+74804-WES,West Bengal,46,Month-to-Month,Fiber Optic,No,No,Credit Card,69.6,48.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+72391-UTT,Uttar Pradesh,35,Month-to-Month,DSL,No,No,Bank Withdrawal,35.0,48.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+78885-TAM,Tamil Nadu,43,Month-to-Month,No Internet,No,No,Credit Card,19.5,47.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+92198-DEL,Delhi,44,Month-to-Month,No Internet,No,No,Credit Card,20.25,47.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+45038-BIH,Bihar,25,Month-to-Month,Fiber Optic,Yes,No,Bank Withdrawal,74.55,47.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+38663-UTT,Uttar Pradesh,42,Month-to-Month,No Internet,No,No,Credit Card,20.3,46.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+56554-RAJ,Rajasthan,29,Month-to-Month,No Internet,No,No,Credit Card,19.75,46.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+47133-ODI,Odisha,60,Month-to-Month,Cable,No,No,Bank Withdrawal,44.6,46.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+74033-ASS,Assam,45,Month-to-Month,Cable,No,No,Bank Withdrawal,25.25,46.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+89804-MAH,Maharashtra,34,Month-to-Month,No Internet,No,No,Credit Card,19.4,46.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+43920-RAJ,Rajasthan,38,Month-to-Month,Cable,Yes,No,Credit Card,49.9,45.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+16764-WES,West Bengal,40,Month-to-Month,No Internet,No,No,Credit Card,20.8,45.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+92398-AND,Andhra Pradesh,35,Month-to-Month,No Internet,No,No,Credit Card,20.0,45.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+78021-UTT,Uttar Pradesh,45,Month-to-Month,No Internet,No,No,Credit Card,25.0,45.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+47957-GUJ,Gujarat,26,Month-to-Month,No Internet,No,No,Credit Card,20.45,45.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+21165-DEL,Delhi,38,Month-to-Month,No Internet,No,No,Credit Card,19.95,45.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+89512-JAM,Jammu & Kashmir,57,Month-to-Month,DSL,Yes,No,Bank Withdrawal,60.95,45.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+51214-MAH,Maharashtra,28,Month-to-Month,Fiber Optic,No,No,Credit Card,73.6,44.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+62497-BIH,Bihar,20,Month-to-Month,No Internet,No,No,Credit Card,20.75,44.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+35995-PUN,Punjab,34,Month-to-Month,No Internet,No,No,Mailed Check,20.0,44.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+45672-TAM,Tamil Nadu,29,Month-to-Month,No Internet,No,No,Mailed Check,20.2,44.3,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+49265-BIH,Bihar,18,Month-to-Month,Cable,Yes,No,Credit Card,55.9,44.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+84577-TEL,Telangana,59,Month-to-Month,Cable,No,No,Bank Withdrawal,59.0,44.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+65987-TAM,Tamil Nadu,52,Month-to-Month,DSL,Yes,No,Bank Withdrawal,61.15,43.9,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+42089-MAH,Maharashtra,32,Month-to-Month,No Internet,No,No,Credit Card,20.7,43.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+51961-BIH,Bihar,47,Month-to-Month,DSL,Yes,No,Credit Card,50.95,43.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+27561-UTT,Uttar Pradesh,19,Month-to-Month,No Internet,No,No,Credit Card,20.25,43.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+82559-CHH,Chhattisgarh,34,Month-to-Month,DSL,No,Yes,Credit Card,64.2,43.0,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+31476-TEL,Telangana,42,Month-to-Month,No Internet,No,No,Credit Card,19.95,42.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+23256-HAR,Haryana,32,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.85,42.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+41500-KAR,Karnataka,31,Month-to-Month,No Internet,No,No,Credit Card,19.85,42.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+21956-JHA,Jharkhand,59,Month-to-Month,Fiber Optic,Yes,Yes,Credit Card,82.3,42.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+19041-AND,Andhra Pradesh,36,Month-to-Month,Cable,Yes,Yes,Credit Card,35.1,41.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+26412-ASS,Assam,30,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.7,41.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+93521-MAH,Maharashtra,55,Month-to-Month,DSL,No,Yes,Bank Withdrawal,,41.7,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+19811-MAH,Maharashtra,35,Month-to-Month,Fiber Optic,Yes,No,Bank Withdrawal,89.85,41.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+13946-HAR,Haryana,41,Month-to-Month,No Internet,No,No,Credit Card,19.65,41.5,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+77911-TEL,Telangana,20,Month-to-Month,No Internet,No,No,Credit Card,23.6,41.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+23855-MAH,Maharashtra,53,Month-to-Month,DSL,No,No,Bank Withdrawal,44.9,40.8,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+36284-ODI,Odisha,43,Month-to-Month,DSL,No,No,Bank Withdrawal,44.55,40.6,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+84535-TAM,Tamil Nadu,46,Month-to-Month,No Internet,No,No,Mailed Check,20.4,40.4,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+83994-DEL,Delhi,48,Month-to-Month,Fiber Optic,No,No,Credit Card,90.7,40.2,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+31294-KAR,Karnataka,50,Month-to-Month,DSL,Yes,No,Bank Withdrawal,49.75,40.1,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+98334-MAD,Madhya Pradesh,67,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.2,40.0,Medium Risk (40-70%),Automated Outreach: 30-Day Check-In + Add-On Trial Offer
+19837-TAM,Tamil Nadu,57,Month-to-Month,Cable,No,No,Bank Withdrawal,51.4,39.9,Low Risk (<40%),Standard Onboarding
+44208-AND,Andhra Pradesh,25,Month-to-Month,DSL,No,No,Bank Withdrawal,69.15,39.8,Low Risk (<40%),Standard Onboarding
+83196-UTT,Uttar Pradesh,61,Month-to-Month,Fiber Optic,Yes,No,Credit Card,80.55,39.1,Low Risk (<40%),Standard Onboarding
+19747-WES,West Bengal,47,Month-to-Month,DSL,Yes,Yes,Bank Withdrawal,64.5,39.1,Low Risk (<40%),Standard Onboarding
+42574-ASS,Assam,25,Month-to-Month,No Internet,No,No,Credit Card,19.55,39.0,Low Risk (<40%),Standard Onboarding
+89188-KAR,Karnataka,26,Month-to-Month,No Internet,No,No,Mailed Check,20.55,38.9,Low Risk (<40%),Standard Onboarding
+92134-BIH,Bihar,24,Month-to-Month,DSL,No,No,Credit Card,34.8,38.8,Low Risk (<40%),Standard Onboarding
+43877-PUN,Punjab,23,Month-to-Month,DSL,No,No,Bank Withdrawal,60.85,38.8,Low Risk (<40%),Standard Onboarding
+58044-KAR,Karnataka,31,Month-to-Month,No Internet,No,No,Credit Card,20.35,38.7,Low Risk (<40%),Standard Onboarding
+81763-DEL,Delhi,36,Month-to-Month,Fiber Optic,Yes,No,Bank Withdrawal,80.45,38.7,Low Risk (<40%),Standard Onboarding
+84770-UTT,Uttar Pradesh,38,Month-to-Month,No Internet,No,No,Mailed Check,20.15,38.4,Low Risk (<40%),Standard Onboarding
+77311-MAD,Madhya Pradesh,47,Month-to-Month,No Internet,No,No,Credit Card,20.25,38.4,Low Risk (<40%),Standard Onboarding
+83817-UTT,Uttar Pradesh,48,Month-to-Month,No Internet,No,No,Mailed Check,21.05,37.7,Low Risk (<40%),Standard Onboarding
+92494-MAH,Maharashtra,39,Month-to-Month,Fiber Optic,Yes,No,Bank Withdrawal,91.15,37.4,Low Risk (<40%),Standard Onboarding
+48939-BIH,Bihar,38,Month-to-Month,DSL,No,No,Bank Withdrawal,49.95,37.2,Low Risk (<40%),Standard Onboarding
+18415-KAR,Karnataka,33,Month-to-Month,No Internet,No,No,Mailed Check,19.1,37.0,Low Risk (<40%),Standard Onboarding
+99488-KAR,Karnataka,50,Month-to-Month,DSL,No,No,Credit Card,24.4,36.7,Low Risk (<40%),Standard Onboarding
+32375-UTT,Uttar Pradesh,23,Month-to-Month,No Internet,No,No,Mailed Check,20.9,36.7,Low Risk (<40%),Standard Onboarding
+35635-TEL,Telangana,26,Month-to-Month,No Internet,No,No,Mailed Check,20.4,36.2,Low Risk (<40%),Standard Onboarding
+25733-HAR,Haryana,80,One Year,Fiber Optic,No,No,Credit Card,95.5,36.2,Low Risk (<40%),Standard Onboarding
+63883-KAR,Karnataka,33,Month-to-Month,No Internet,No,No,Mailed Check,20.45,36.2,Low Risk (<40%),Standard Onboarding
+21247-ASS,Assam,58,Month-to-Month,No Internet,No,No,Credit Card,19.5,35.8,Low Risk (<40%),Standard Onboarding
+54997-UTT,Uttar Pradesh,55,Month-to-Month,DSL,No,No,Credit Card,44.0,35.7,Low Risk (<40%),Standard Onboarding
+82965-TEL,Telangana,38,Month-to-Month,Cable,No,No,Credit Card,44.75,35.4,Low Risk (<40%),Standard Onboarding
+43297-MAH,Maharashtra,60,Month-to-Month,Cable,No,Yes,Credit Card,50.2,35.2,Low Risk (<40%),Standard Onboarding
+18015-ODI,Odisha,28,Month-to-Month,DSL,No,Yes,Bank Withdrawal,49.9,35.1,Low Risk (<40%),Standard Onboarding
+33910-TEL,Telangana,63,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.55,35.0,Low Risk (<40%),Standard Onboarding
+61331-UTT,Uttarakhand,36,Month-to-Month,DSL,Yes,No,Credit Card,50.75,34.4,Low Risk (<40%),Standard Onboarding
+82427-MAH,Maharashtra,36,Month-to-Month,No Internet,No,No,Credit Card,19.55,34.4,Low Risk (<40%),Standard Onboarding
+81118-MAD,Madhya Pradesh,31,Month-to-Month,Cable,No,No,Credit Card,45.8,34.1,Low Risk (<40%),Standard Onboarding
+56728-RAJ,Rajasthan,40,Month-to-Month,DSL,No,No,Credit Card,45.6,34.1,Low Risk (<40%),Standard Onboarding
+19898-HAR,Haryana,31,Month-to-Month,No Internet,No,No,Credit Card,19.45,34.0,Low Risk (<40%),Standard Onboarding
+86970-KER,Kerala,57,Month-to-Month,DSL,No,No,Bank Withdrawal,49.5,33.9,Low Risk (<40%),Standard Onboarding
+73044-KAR,Karnataka,23,Month-to-Month,Fiber Optic,No,No,Credit Card,74.6,33.9,Low Risk (<40%),Standard Onboarding
+25048-TEL,Telangana,47,Month-to-Month,No Internet,No,No,Credit Card,24.0,33.8,Low Risk (<40%),Standard Onboarding
+57457-MAD,Madhya Pradesh,46,Month-to-Month,No Internet,No,No,Mailed Check,20.0,33.7,Low Risk (<40%),Standard Onboarding
+45771-KAR,Karnataka,50,Month-to-Month,DSL,No,No,Credit Card,44.45,33.1,Low Risk (<40%),Standard Onboarding
+78220-TAM,Tamil Nadu,21,Month-to-Month,Fiber Optic,No,Yes,Credit Card,89.85,33.1,Low Risk (<40%),Standard Onboarding
+32587-UTT,Uttar Pradesh,30,Month-to-Month,Cable,No,No,Credit Card,45.45,32.9,Low Risk (<40%),Standard Onboarding
+48307-WES,West Bengal,56,One Year,Cable,No,No,Bank Withdrawal,69.95,32.7,Low Risk (<40%),Standard Onboarding
+18829-TAM,Tamil Nadu,49,Month-to-Month,No Internet,No,No,Credit Card,18.8,32.5,Low Risk (<40%),Standard Onboarding
+67752-MAH,Maharashtra,28,Month-to-Month,Cable,No,No,Credit Card,45.3,32.5,Low Risk (<40%),Standard Onboarding
+12469-AND,Andhra Pradesh,24,Month-to-Month,DSL,No,No,Credit Card,55.3,32.3,Low Risk (<40%),Standard Onboarding
+91835-GUJ,Gujarat,21,Month-to-Month,Cable,No,Yes,Bank Withdrawal,75.5,31.8,Low Risk (<40%),Standard Onboarding
+46081-TAM,Tamil Nadu,41,Month-to-Month,DSL,No,No,Credit Card,45.15,31.2,Low Risk (<40%),Standard Onboarding
+61203-PUN,Punjab,19,Month-to-Month,Cable,No,Yes,Bank Withdrawal,64.6,31.2,Low Risk (<40%),Standard Onboarding
+45213-AND,Andhra Pradesh,25,Month-to-Month,Cable,Yes,No,Credit Card,61.2,31.1,Low Risk (<40%),Standard Onboarding
+46004-TAM,Tamil Nadu,25,Month-to-Month,DSL,No,Yes,Bank Withdrawal,,30.8,Low Risk (<40%),Standard Onboarding
+92228-BIH,Bihar,22,Month-to-Month,Cable,No,No,Credit Card,25.15,30.7,Low Risk (<40%),Standard Onboarding
+77230-RAJ,Rajasthan,59,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.65,30.5,Low Risk (<40%),Standard Onboarding
+49304-KAR,Karnataka,32,Month-to-Month,DSL,No,No,Credit Card,49.8,30.1,Low Risk (<40%),Standard Onboarding
+81169-TEL,Telangana,62,Month-to-Month,No Internet,No,No,Bank Withdrawal,18.85,30.0,Low Risk (<40%),Standard Onboarding
+99515-ASS,Assam,34,Month-to-Month,Cable,No,Yes,Credit Card,65.25,29.9,Low Risk (<40%),Standard Onboarding
+99996-HAR,Haryana,22,Month-to-Month,DSL,Yes,No,Credit Card,53.55,29.7,Low Risk (<40%),Standard Onboarding
+39540-BIH,Bihar,34,Month-to-Month,Cable,No,Yes,Credit Card,49.05,29.6,Low Risk (<40%),Standard Onboarding
+97615-MAH,Maharashtra,23,Month-to-Month,No Internet,No,No,Credit Card,20.2,29.3,Low Risk (<40%),Standard Onboarding
+53764-WES,West Bengal,36,Month-to-Month,Cable,No,No,Credit Card,24.9,29.1,Low Risk (<40%),Standard Onboarding
+83939-AND,Andhra Pradesh,42,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.1,28.9,Low Risk (<40%),Standard Onboarding
+62968-UTT,Uttar Pradesh,18,Month-to-Month,Cable,No,Yes,Credit Card,59.55,28.7,Low Risk (<40%),Standard Onboarding
+34101-TAM,Tamil Nadu,41,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.2,28.6,Low Risk (<40%),Standard Onboarding
+32966-HAR,Haryana,23,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.2,28.3,Low Risk (<40%),Standard Onboarding
+77688-TAM,Tamil Nadu,35,Month-to-Month,DSL,No,Yes,Credit Card,49.0,28.2,Low Risk (<40%),Standard Onboarding
+71689-PUN,Punjab,42,Month-to-Month,DSL,No,No,Credit Card,43.95,27.9,Low Risk (<40%),Standard Onboarding
+83736-UTT,Uttar Pradesh,43,Month-to-Month,DSL,No,No,Credit Card,45.35,27.7,Low Risk (<40%),Standard Onboarding
+63487-MAH,Maharashtra,36,Month-to-Month,Cable,No,No,Credit Card,44.75,27.6,Low Risk (<40%),Standard Onboarding
+54195-MAH,Maharashtra,61,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.75,27.5,Low Risk (<40%),Standard Onboarding
+32586-UTT,Uttar Pradesh,25,Month-to-Month,No Internet,No,No,Credit Card,,27.5,Low Risk (<40%),Standard Onboarding
+58848-PUN,Punjab,58,Month-to-Month,Cable,Yes,No,Credit Card,49.8,27.4,Low Risk (<40%),Standard Onboarding
+12340-DEL,Delhi,51,Month-to-Month,Cable,No,No,Credit Card,62.8,27.3,Low Risk (<40%),Standard Onboarding
+63464-AND,Andhra Pradesh,48,Month-to-Month,DSL,No,Yes,Credit Card,60.65,27.3,Low Risk (<40%),Standard Onboarding
+21642-TEL,Telangana,60,Month-to-Month,DSL,Yes,Yes,Bank Withdrawal,54.5,26.0,Low Risk (<40%),Standard Onboarding
+96430-PUN,Punjab,37,Month-to-Month,DSL,Yes,No,Credit Card,48.75,26.0,Low Risk (<40%),Standard Onboarding
+23078-UTT,Uttar Pradesh,57,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.3,26.0,Low Risk (<40%),Standard Onboarding
+35075-PUN,Punjab,64,Month-to-Month,Cable,No,Yes,Credit Card,55.05,25.3,Low Risk (<40%),Standard Onboarding
+95991-MAD,Madhya Pradesh,37,Month-to-Month,Cable,No,Yes,Credit Card,50.25,25.2,Low Risk (<40%),Standard Onboarding
+83440-GUJ,Gujarat,53,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.0,24.6,Low Risk (<40%),Standard Onboarding
+74978-MAH,Maharashtra,28,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.75,24.3,Low Risk (<40%),Standard Onboarding
+75802-MAH,Maharashtra,61,Month-to-Month,No Internet,No,No,Credit Card,20.05,23.9,Low Risk (<40%),Standard Onboarding
+34169-RAJ,Rajasthan,51,Month-to-Month,No Internet,No,No,Credit Card,24.85,23.9,Low Risk (<40%),Standard Onboarding
+72469-MAD,Madhya Pradesh,56,Month-to-Month,Cable,Yes,No,Credit Card,55.7,23.5,Low Risk (<40%),Standard Onboarding
+38748-AND,Andhra Pradesh,22,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.65,23.5,Low Risk (<40%),Standard Onboarding
+42029-TAM,Tamil Nadu,32,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.5,23.2,Low Risk (<40%),Standard Onboarding
+17250-HAR,Haryana,23,Month-to-Month,DSL,No,No,Credit Card,49.25,23.0,Low Risk (<40%),Standard Onboarding
+88111-MAH,Maharashtra,52,Month-to-Month,Fiber Optic,Yes,Yes,Credit Card,83.4,22.3,Low Risk (<40%),Standard Onboarding
+41795-UTT,Uttar Pradesh,58,Month-to-Month,No Internet,No,No,Credit Card,19.75,22.2,Low Risk (<40%),Standard Onboarding
+66164-CHH,Chhattisgarh,62,Month-to-Month,No Internet,No,No,Credit Card,19.4,22.0,Low Risk (<40%),Standard Onboarding
+71564-KAR,Karnataka,48,Month-to-Month,No Internet,No,No,Credit Card,19.05,21.6,Low Risk (<40%),Standard Onboarding
+99475-KAR,Karnataka,22,Month-to-Month,DSL,No,No,Credit Card,51.55,21.6,Low Risk (<40%),Standard Onboarding
+98301-WES,West Bengal,28,Month-to-Month,Cable,Yes,No,Bank Withdrawal,53.45,21.4,Low Risk (<40%),Standard Onboarding
+92527-KAR,Karnataka,40,Month-to-Month,No Internet,No,No,Credit Card,20.05,21.3,Low Risk (<40%),Standard Onboarding
+74651-WES,West Bengal,30,Month-to-Month,DSL,No,No,Credit Card,29.2,21.3,Low Risk (<40%),Standard Onboarding
+12257-ASS,Assam,39,Month-to-Month,No Internet,No,No,Credit Card,19.55,20.8,Low Risk (<40%),Standard Onboarding
+82718-TAM,Tamil Nadu,32,Month-to-Month,No Internet,No,No,Bank Withdrawal,20.7,20.8,Low Risk (<40%),Standard Onboarding
+99144-UTT,Uttar Pradesh,41,Month-to-Month,No Internet,No,No,Credit Card,19.65,20.7,Low Risk (<40%),Standard Onboarding
+71234-HAR,Haryana,44,Month-to-Month,No Internet,No,No,Credit Card,19.4,20.6,Low Risk (<40%),Standard Onboarding
+64327-AND,Andhra Pradesh,59,Month-to-Month,No Internet,No,No,Credit Card,20.65,20.6,Low Risk (<40%),Standard Onboarding
+53449-MAH,Maharashtra,52,Month-to-Month,No Internet,No,No,Credit Card,19.9,20.3,Low Risk (<40%),Standard Onboarding
+65580-UTT,Uttar Pradesh,54,Month-to-Month,No Internet,No,No,Credit Card,19.1,20.1,Low Risk (<40%),Standard Onboarding
+85428-HAR,Haryana,62,Month-to-Month,No Internet,No,No,Credit Card,20.1,20.1,Low Risk (<40%),Standard Onboarding
+48018-RAJ,Rajasthan,39,Month-to-Month,No Internet,No,No,Credit Card,19.55,20.0,Low Risk (<40%),Standard Onboarding
+71210-WES,West Bengal,58,Month-to-Month,No Internet,No,No,Credit Card,19.85,20.0,Low Risk (<40%),Standard Onboarding
+15591-KAR,Karnataka,26,Month-to-Month,No Internet,No,No,Credit Card,20.4,19.9,Low Risk (<40%),Standard Onboarding
+31918-KAR,Karnataka,37,Month-to-Month,Cable,Yes,Yes,Credit Card,41.35,19.9,Low Risk (<40%),Standard Onboarding
+79342-KAR,Karnataka,39,Month-to-Month,DSL,Yes,Yes,Credit Card,64.4,19.8,Low Risk (<40%),Standard Onboarding
+83113-GUJ,Gujarat,35,Month-to-Month,DSL,No,Yes,Credit Card,29.15,19.8,Low Risk (<40%),Standard Onboarding
+36483-KAR,Karnataka,42,Month-to-Month,No Internet,No,No,Credit Card,19.75,19.6,Low Risk (<40%),Standard Onboarding
+66612-KAR,Karnataka,58,Month-to-Month,No Internet,No,No,Credit Card,19.95,19.6,Low Risk (<40%),Standard Onboarding
+15803-UTT,Uttar Pradesh,34,Month-to-Month,No Internet,No,No,Credit Card,19.15,19.5,Low Risk (<40%),Standard Onboarding
+74378-KAR,Karnataka,37,Month-to-Month,DSL,Yes,Yes,Credit Card,54.45,19.5,Low Risk (<40%),Standard Onboarding
+94609-HAR,Haryana,45,Month-to-Month,No Internet,No,No,Credit Card,19.65,19.4,Low Risk (<40%),Standard Onboarding
+94243-TAM,Tamil Nadu,34,Month-to-Month,No Internet,No,No,Credit Card,19.9,19.3,Low Risk (<40%),Standard Onboarding
+71261-TAM,Tamil Nadu,59,Month-to-Month,Cable,Yes,Yes,Bank Withdrawal,70.45,19.3,Low Risk (<40%),Standard Onboarding
+54598-TAM,Tamil Nadu,59,Month-to-Month,No Internet,No,No,Credit Card,19.75,19.2,Low Risk (<40%),Standard Onboarding
+38779-HAR,Haryana,25,Month-to-Month,No Internet,No,No,Credit Card,20.05,19.2,Low Risk (<40%),Standard Onboarding
+66749-KER,Kerala,47,Month-to-Month,No Internet,No,No,Credit Card,20.75,19.1,Low Risk (<40%),Standard Onboarding
+65531-MAH,Maharashtra,55,Month-to-Month,No Internet,No,No,Credit Card,19.8,19.1,Low Risk (<40%),Standard Onboarding
+95822-AND,Andhra Pradesh,34,Month-to-Month,No Internet,No,No,Credit Card,19.2,18.7,Low Risk (<40%),Standard Onboarding
+95735-PUN,Punjab,53,Month-to-Month,No Internet,No,No,Credit Card,19.25,18.7,Low Risk (<40%),Standard Onboarding
+23683-TEL,Telangana,26,Month-to-Month,No Internet,No,No,Credit Card,20.25,18.6,Low Risk (<40%),Standard Onboarding
+57256-BIH,Bihar,18,Month-to-Month,No Internet,No,No,Credit Card,19.85,18.2,Low Risk (<40%),Standard Onboarding
+86289-UTT,Uttar Pradesh,27,Month-to-Month,No Internet,No,No,Credit Card,20.3,18.2,Low Risk (<40%),Standard Onboarding
+21065-HAR,Haryana,27,Month-to-Month,No Internet,No,No,Credit Card,20.3,18.1,Low Risk (<40%),Standard Onboarding
+42768-TAM,Tamil Nadu,45,Month-to-Month,No Internet,No,No,Credit Card,19.4,18.1,Low Risk (<40%),Standard Onboarding
+39764-UTT,Uttar Pradesh,39,Month-to-Month,No Internet,No,No,Credit Card,19.35,18.0,Low Risk (<40%),Standard Onboarding
+14567-TAM,Tamil Nadu,43,Month-to-Month,No Internet,No,No,Credit Card,20.35,17.8,Low Risk (<40%),Standard Onboarding
+47737-UTT,Uttar Pradesh,42,Month-to-Month,No Internet,No,No,Credit Card,19.65,17.7,Low Risk (<40%),Standard Onboarding
+52695-UTT,Uttar Pradesh,52,Month-to-Month,No Internet,No,No,Credit Card,20.35,17.6,Low Risk (<40%),Standard Onboarding
+79905-UTT,Uttar Pradesh,24,Month-to-Month,No Internet,No,No,Credit Card,20.45,17.5,Low Risk (<40%),Standard Onboarding
+32080-WES,West Bengal,33,Month-to-Month,No Internet,No,No,Credit Card,19.6,17.5,Low Risk (<40%),Standard Onboarding
+98767-WES,West Bengal,26,Month-to-Month,No Internet,No,No,Credit Card,20.05,17.0,Low Risk (<40%),Standard Onboarding
+53612-UTT,Uttar Pradesh,39,Month-to-Month,No Internet,No,No,Credit Card,20.85,17.0,Low Risk (<40%),Standard Onboarding
+53815-BIH,Bihar,36,Month-to-Month,No Internet,No,No,Credit Card,19.7,17.0,Low Risk (<40%),Standard Onboarding
+36017-TAM,Tamil Nadu,52,Month-to-Month,No Internet,No,No,Credit Card,19.55,16.7,Low Risk (<40%),Standard Onboarding
+34024-AND,Andhra Pradesh,45,Month-to-Month,No Internet,No,No,Credit Card,20.05,16.6,Low Risk (<40%),Standard Onboarding
+86891-GUJ,Gujarat,25,Month-to-Month,No Internet,No,No,Credit Card,20.05,16.6,Low Risk (<40%),Standard Onboarding
+51657-TAM,Tamil Nadu,54,Month-to-Month,No Internet,No,No,Credit Card,20.85,16.5,Low Risk (<40%),Standard Onboarding
+16244-UTT,Uttar Pradesh,19,Month-to-Month,No Internet,No,No,Credit Card,19.55,16.2,Low Risk (<40%),Standard Onboarding
+95053-UTT,Uttar Pradesh,32,Month-to-Month,No Internet,No,No,Credit Card,24.6,16.2,Low Risk (<40%),Standard Onboarding
+58974-MAD,Madhya Pradesh,34,Month-to-Month,No Internet,No,No,Credit Card,20.3,16.1,Low Risk (<40%),Standard Onboarding
+51597-MAD,Madhya Pradesh,26,Month-to-Month,No Internet,No,No,Credit Card,19.9,15.9,Low Risk (<40%),Standard Onboarding
+61474-TEL,Telangana,52,Month-to-Month,No Internet,No,No,Credit Card,20.35,15.8,Low Risk (<40%),Standard Onboarding
+28239-UTT,Uttar Pradesh,55,Month-to-Month,No Internet,No,No,Credit Card,19.95,15.7,Low Risk (<40%),Standard Onboarding
+22782-ODI,Odisha,50,Month-to-Month,No Internet,No,No,Credit Card,19.3,15.7,Low Risk (<40%),Standard Onboarding
+62842-HAR,Haryana,33,Month-to-Month,No Internet,No,No,Credit Card,19.3,15.5,Low Risk (<40%),Standard Onboarding
+27553-UTT,Uttar Pradesh,53,Month-to-Month,No Internet,No,No,Credit Card,20.3,15.4,Low Risk (<40%),Standard Onboarding
+12136-RAJ,Rajasthan,25,Month-to-Month,No Internet,No,No,Bank Withdrawal,19.9,15.3,Low Risk (<40%),Standard Onboarding
+22119-WES,West Bengal,31,Month-to-Month,No Internet,No,No,Credit Card,20.05,15.2,Low Risk (<40%),Standard Onboarding
+33776-BIH,Bihar,32,Month-to-Month,No Internet,No,No,Credit Card,19.2,15.1,Low Risk (<40%),Standard Onboarding
+84508-TAM,Tamil Nadu,28,Month-to-Month,No Internet,No,No,Credit Card,21.1,14.8,Low Risk (<40%),Standard Onboarding
+79168-UTT,Uttar Pradesh,78,One Year,Cable,No,No,Bank Withdrawal,44.3,14.7,Low Risk (<40%),Standard Onboarding
+23605-MAH,Maharashtra,31,Month-to-Month,No Internet,No,No,Credit Card,20.75,14.2,Low Risk (<40%),Standard Onboarding
+73108-GUJ,Gujarat,38,Month-to-Month,No Internet,No,No,Credit Card,20.25,14.1,Low Risk (<40%),Standard Onboarding
+84720-GUJ,Gujarat,55,Month-to-Month,No Internet,No,No,Credit Card,19.2,13.9,Low Risk (<40%),Standard Onboarding
+75058-TEL,Telangana,59,One Year,DSL,No,Yes,Credit Card,74.1,13.9,Low Risk (<40%),Standard Onboarding
+81098-GUJ,Gujarat,31,Month-to-Month,DSL,Yes,No,Credit Card,51.25,13.6,Low Risk (<40%),Standard Onboarding
+53186-HAR,Haryana,74,One Year,DSL,No,No,Bank Withdrawal,45.25,13.3,Low Risk (<40%),Standard Onboarding
+31601-DEL,Delhi,31,Month-to-Month,No Internet,No,No,Credit Card,19.65,13.1,Low Risk (<40%),Standard Onboarding
+45978-GUJ,Gujarat,38,Month-to-Month,No Internet,No,No,Credit Card,20.75,12.5,Low Risk (<40%),Standard Onboarding
+91505-DEL,Delhi,62,Two Year,Fiber Optic,No,No,Bank Withdrawal,94.85,12.2,Low Risk (<40%),Standard Onboarding
+49201-GUJ,Gujarat,37,Month-to-Month,DSL,Yes,No,Credit Card,29.9,12.1,Low Risk (<40%),Standard Onboarding
+49273-PUD,Puducherry,45,Two Year,DSL,Yes,Yes,Mailed Check,59.5,11.6,Low Risk (<40%),Standard Onboarding
+76233-BIH,Bihar,78,Two Year,Fiber Optic,No,No,Credit Card,70.6,11.4,Low Risk (<40%),Standard Onboarding
+93520-GUJ,Gujarat,67,One Year,Fiber Optic,No,No,Bank Withdrawal,72.1,10.9,Low Risk (<40%),Standard Onboarding
+83610-BIH,Bihar,66,Two Year,Fiber Optic,No,No,Bank Withdrawal,74.2,9.5,Low Risk (<40%),Standard Onboarding
+35606-BIH,Bihar,76,One Year,Fiber Optic,No,No,Credit Card,75.05,8.7,Low Risk (<40%),Standard Onboarding
+26139-KAR,Karnataka,76,Two Year,DSL,No,No,Mailed Check,49.95,7.6,Low Risk (<40%),Standard Onboarding
+72971-TAM,Tamil Nadu,81,One Year,Fiber Optic,No,Yes,Bank Withdrawal,74.7,7.4,Low Risk (<40%),Standard Onboarding
+41348-BIH,Bihar,64,Two Year,Fiber Optic,No,No,Credit Card,81.5,5.6,Low Risk (<40%),Standard Onboarding
+23148-CHH,Chhattisgarh,74,Two Year,DSL,No,No,Bank Withdrawal,44.0,5.2,Low Risk (<40%),Standard Onboarding
+67994-MAD,Madhya Pradesh,75,Two Year,DSL,No,No,Bank Withdrawal,46.3,5.0,Low Risk (<40%),Standard Onboarding
+57012-TAM,Tamil Nadu,78,Two Year,DSL,No,No,Bank Withdrawal,45.2,5.0,Low Risk (<40%),Standard Onboarding
+17154-HAR,Haryana,32,One Year,No Internet,No,No,Mailed Check,18.8,4.9,Low Risk (<40%),Standard Onboarding
+43604-TAM,Tamil Nadu,18,One Year,No Internet,No,No,Mailed Check,19.65,4.6,Low Risk (<40%),Standard Onboarding
+22137-KAR,Karnataka,51,One Year,No Internet,No,No,Credit Card,19.85,4.0,Low Risk (<40%),Standard Onboarding
+64095-BIH,Bihar,27,One Year,No Internet,No,No,Bank Withdrawal,,4.0,Low Risk (<40%),Standard Onboarding
+46571-HAR,Haryana,65,Two Year,Fiber Optic,No,No,Bank Withdrawal,84.05,3.9,Low Risk (<40%),Standard Onboarding
+48051-GUJ,Gujarat,49,One Year,DSL,No,No,Credit Card,25.85,3.9,Low Risk (<40%),Standard Onboarding
+71183-TAM,Tamil Nadu,39,One Year,No Internet,No,No,Credit Card,19.6,3.8,Low Risk (<40%),Standard Onboarding
+93667-KER,Kerala,38,One Year,No Internet,No,No,Credit Card,20.55,3.8,Low Risk (<40%),Standard Onboarding
+65405-MAH,Maharashtra,65,One Year,No Internet,No,No,Mailed Check,20.25,3.7,Low Risk (<40%),Standard Onboarding
+52403-WES,West Bengal,66,Two Year,Fiber Optic,No,No,Bank Withdrawal,71.25,3.5,Low Risk (<40%),Standard Onboarding
+44693-UTT,Uttar Pradesh,53,One Year,No Internet,No,No,Credit Card,20.3,3.3,Low Risk (<40%),Standard Onboarding
+85506-MAH,Maharashtra,23,One Year,No Internet,No,No,Credit Card,20.2,3.3,Low Risk (<40%),Standard Onboarding
+36323-UTT,Uttar Pradesh,48,One Year,No Internet,No,No,Bank Withdrawal,20.5,3.3,Low Risk (<40%),Standard Onboarding
+88728-UTT,Uttar Pradesh,42,One Year,No Internet,No,No,Credit Card,21.2,3.3,Low Risk (<40%),Standard Onboarding
+46619-RAJ,Rajasthan,25,One Year,No Internet,No,No,Credit Card,20.4,3.2,Low Risk (<40%),Standard Onboarding
+94978-PUN,Punjab,36,One Year,No Internet,No,No,Credit Card,19.45,3.0,Low Risk (<40%),Standard Onboarding
+83050-PUN,Punjab,25,One Year,No Internet,No,No,Credit Card,20.45,2.9,Low Risk (<40%),Standard Onboarding
+33565-UTT,Uttar Pradesh,72,Two Year,Fiber Optic,No,No,Bank Withdrawal,74.3,2.7,Low Risk (<40%),Standard Onboarding
+33472-HAR,Haryana,77,Two Year,Fiber Optic,No,No,Bank Withdrawal,73.85,2.6,Low Risk (<40%),Standard Onboarding
+75641-PUN,Punjab,77,Two Year,Fiber Optic,No,No,Bank Withdrawal,83.8,2.5,Low Risk (<40%),Standard Onboarding
+72275-GUJ,Gujarat,45,One Year,No Internet,No,No,Credit Card,19.95,2.4,Low Risk (<40%),Standard Onboarding
+28317-MAD,Madhya Pradesh,29,Two Year,No Internet,No,No,Mailed Check,19.1,1.8,Low Risk (<40%),Standard Onboarding
+87704-GUJ,Gujarat,38,Two Year,No Internet,No,No,Credit Card,20.45,1.8,Low Risk (<40%),Standard Onboarding
+27880-AND,Andhra Pradesh,48,Two Year,No Internet,No,No,Credit Card,26.4,1.7,Low Risk (<40%),Standard Onboarding
+31412-HAR,Haryana,81,Two Year,No Internet,No,No,Bank Withdrawal,19.2,1.7,Low Risk (<40%),Standard Onboarding
+26567-UTT,Uttar Pradesh,67,Two Year,No Internet,No,No,Credit Card,20.35,1.6,Low Risk (<40%),Standard Onboarding
+46479-GUJ,Gujarat,41,Two Year,DSL,Yes,Yes,Credit Card,71.1,1.2,Low Risk (<40%),Standard Onboarding

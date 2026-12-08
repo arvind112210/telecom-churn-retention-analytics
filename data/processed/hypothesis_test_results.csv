@@ -1,0 +1,7 @@
+Hypothesis_Test,Method,Statistic,p_value,Significant_at_0.05
+Contract Type vs Churn,Chi-Square,1561.13,0.00e+00,Yes
+Online Security vs Churn (Internet Users),Chi-Square,455.1,5.59e-101,Yes
+Premium Support vs Churn (Internet Users),Chi-Square,427.75,5.02e-95,Yes
+Internet Type vs Churn (Internet Users),Chi-Square,207.08,1.08e-45,Yes
+Monthly Charge (Churned vs Stayed) [Med: 79.6 vs 66.7],Mann-Whitney U,4304130.0,4.36e-34,Yes
+Customer Age (Churned vs Stayed) [Med: 50.0 vs 45.0],Mann-Whitney U,4187139.5,1.63e-15,Yes
